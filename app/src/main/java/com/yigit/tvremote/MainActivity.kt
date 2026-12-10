@@ -173,7 +173,7 @@ private val desc = b(
             return
         }
         val ok = hid?.sendReport(h, id, press) == true
-        info.text = if (ok) "" else "Gönderilemedi, eşleşmeyi silip yeniden bağla"
+            info.text = "id=$id boot=$boot gonderildi=$ok"
         ui.postDelayed({ hid?.sendReport(h, id, release) }, 70)
     }
 
